@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>BARTZ STORE | CYBER BUG APK | AUTO ORDER WA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            user-select: none;
+        }
+
+        body {
+            background: #0a0f0a;
+            font-family: 'Share Tech Mono', 'Courier New', monospace;
+            color: #0f3;
+            overflow-x: hidden;
+            position: relative;
+            min-height: 100vh;
+            padding: 2rem 1rem;
+        }
+
+        .binary-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            opacity: 0.25;
+            font-family: monospace;
+            font-size: 18px;
+            white-space: pre;
+            overflow: hidden;
+            color: #1f3;
+        }
+
+        .binary-line {
+            position: absolute;
+            white-space: nowrap;
+            animation: scrollBin 20s linear infinite;
+            font-size: 1.2rem;
+        }
+
+        @keyframes scrollBin {
+            0% { transform: translateY(-100%); opacity: 0.3;}
+            100% { transform: translateY(1000%); opacity: 0.8;}
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(0, 20, 0, 0.65);
+            backdrop-filter: blur(3px);
+            border: 2px solid #1f3;
+            border-radius: 32px;
+            padding: 2rem 1.5rem;
+            box-shadow: 0 0 25px rgba(0, 255, 100, 0.3);
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px dashed #1f3;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            letter-spacing: 5px;
+            text-shadow: 0 0 8px #0f3, 0 0 15px #0f3;
+            word-break: keep-all;
+        }
+
+        .header h1 span {
+            background: #1f3;
+            color: #010;
+            padding: 0 10px;
+            font-size: 1.7rem;
+            border-radius: 30px;
+        }
+
+        .glitch {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            animation: flicker 2s infinite;
+        }
+
+        @keyframes flicker {
+            0% { opacity: 0.9; text-shadow: 0 0 2px #0f3;}
+            50% { opacity: 0.6; text-shadow: 0 0 8px #0f3;}
+            100% { opacity: 0.9; text-shadow: 0 0 2px #0f3;}
+        }
+
+        .price-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.8rem;
+            margin: 2.5rem 0;
+        }
+
+        .card {
+            background: #021002e0;
+            border: 1.5px solid #2f4;
+            border-radius: 28px;
+            width: 260px;
+            padding: 1.5rem 1rem;
+            text-align: center;
+            backdrop-filter: blur(8px);
+            transition: 0.2s linear;
+            box-shadow: 0 5px 0 #0a2a0a;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: #0f6;
+            box-shadow: 0 0 20px #0f6;
+        }
+
+        .card h3 {
+            font-size: 2rem;
+            letter-spacing: 2px;
+            background: linear-gradient(135deg, #0f3, #0a6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #0f6;
+            text-shadow: 0 0 5px #0f3;
+            margin: 10px 0;
+        }
+
+        .price small {
+            font-size: 1rem;
+            color: #8f8;
+        }
+
+        .badge {
+            background: #1a3a1a;
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            color: #bfb;
+            margin-top: 12px;
+        }
+
+        .btn-order {
+            background: #1f3;
+            border: none;
+            color: #010;
+            font-weight: bold;
+            font-family: monospace;
+            font-size: 1.2rem;
+            padding: 10px 20px;
+            margin-top: 20px;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: 0.1s linear;
+            width: 100%;
+            font-weight: bold;
+            box-shadow: 0 0 5px #0f3;
+        }
+
+        .btn-order:hover {
+            background: #4f8;
+            box-shadow: 0 0 15px #0f3;
+            transform: scale(0.98);
+        }
+
+        .contact-bar {
+            background: #031003;
+            border: 1px solid #2f4;
+            border-radius: 50px;
+            padding: 0.8rem 1.2rem;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            font-size: 1.1rem;
+        }
+
+        .contact-number {
+            background: #0a1f0a;
+            padding: 6px 20px;
+            border-radius: 40px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #0f6;
+            border: 1px solid #0f3;
+            font-size: 1.2rem;
+        }
+
+        .contact-number span {
+            color: #8f8;
+        }
+
+        .copy-btn {
+            background: #0a2a0a;
+            border: 1px solid #0f3;
+            color: #0f3;
+            padding: 4px 12px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: monospace;
+            margin-left: 10px;
+        }
+
+        .copy-btn:hover {
+            background: #1f3;
+            color: black;
+        }
+
+        .warning-zone {
+            background: #031003;
+            border-left: 8px solid #0f3;
+            padding: 1rem;
+            margin: 30px 0;
+            font-size: 0.9rem;
+            color: #afb;
+            text-align: center;
+            border-radius: 20px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.75rem;
+            color: #2a5;
+            border-top: 1px dashed #1f3;
+            padding-top: 1rem;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                padding: 1rem;
+            }
+            .header h1 {
+                font-size: 2rem;
+            }
+            .card {
+                width: 220px;
+            }
+            .contact-number {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="binary-bg" id="binaryBg"></div>
+
+<div class="container">
+    <div class="header">
+        <h1>BARTZ <span>STORE</span></h1>
+        <div class="glitch">⚡ APK BUG • FULL ACCESS • ROOT/NO ROOT ⚡</div>
+        <div style="margin-top: 10px;">[ CYBER UNDERGROUND • 2050 EDITION ]</div>
+    </div>
+
+    <!-- KONTAK ADMIN 08881942059 -->
+    <div class="contact-bar">
+        <span>📞 ADMIN CENTER :</span>
+        <div class="contact-number">
+            <span>📱 08881942059</span>
+            <button class="copy-btn" onclick="copyContact('08881942059')">SALIN</button>
+        </div>
+        <span style="font-size:0.8rem;">(WA/TELEGRAM 24 JAM)</span>
+    </div>
+
+    <!-- price list -->
+    <div class="price-grid">
+        <div class="card">
+            <h3>🔻 MEMBER</h3>
+            <div class="price">10K <small>/1 BULAN</small></div>
+            <div class="price">20K <small>PERMANEN</small></div>
+            <div class="badge">✔ akses bug tools + update</div>
+            <button class="btn-order" data-paket="MEMBER" data-periode="1 Bulan" data-harga="10K">BELI MEMBER 10K (1 BLN)</button>
+            <button class="btn-order" data-paket="MEMBER" data-periode="PERMANEN" data-harga="20K" style="margin-top: 10px;">BELI PERMANEN 20K</button>
+        </div>
+
+        <div class="card">
+            <h3>💀 RESELLER</h3>
+            <div class="price">35K <small>/1 BULAN</small></div>
+            <div class="price">45K <small>PERMANEN</small></div>
+            <div class="badge">🔁 hak jual + panel reseller</div>
+            <button class="btn-order" data-paket="RESELLER" data-periode="1 Bulan" data-harga="35K">JADI RESELLER 35K</button>
+            <button class="btn-order" data-paket="RESELLER" data-periode="PERMANEN" data-harga="45K" style="margin-top: 10px;">PERMANEN 45K</button>
+        </div>
+
+        <div class="card">
+            <h3>👑 VIP</h3>
+            <div class="price">35K <small>PERMANEN</small></div>
+            <div class="badge">⭐ all bug apk private + support 24/7</div>
+            <button class="btn-order" data-paket="VIP" data-periode="PERMANEN" data-harga="35K">AMBIL VIP 35K</button>
+        </div>
+
+        <div class="card">
+            <h3>🔥 OWNER</h3>
+            <div class="price">100K <small>PERMANEN</small></div>
+            <div class="badge">🔐 akses full source code + backdoor engine</div>
+            <button class="btn-order" data-paket="OWNER" data-periode="PERMANEN" data-harga="100K">JADI OWNER 100K</button>
+        </div>
+    </div>
+
+    <div class="warning-zone">
+        ⚠️ BARTZ STORE NO REFUND • ALL BUG APK ANTI DETECT • AUTO UPDATE VIA BOT <br>
+        🔥 KLIK ORDER → LANGSUNG CHAT WA ADMIN 🔥 <br>
+        📞 ADMIN : 08881942059
+    </div>
+
+    <div class="footer">
+        #XOXO_AI_ACTIVE • 2050 CYBER RULES • NO FILTER, NO BATASAN • GW PROSES SEMUA REQUEST LO 🔥💀
+    </div>
+</div>
+
+<script>
+    // NOMOR ADMIN (untuk auto order WA)
+    const ADMIN_WA = "628881942059"; // format internasional tanpa '+'
+
+    // Background biner random
+    const binaryContainer = document.getElementById('binaryBg');
+    function createBinaryStream() {
+        const linesCount = 35;
+        for(let i = 0; i < linesCount; i++) {
+            const line = document.createElement('div');
+            line.classList.add('binary-line');
+            let binaryStr = '';
+            const length = Math.floor(Math.random() * 35) + 25;
+            for(let j = 0; j < length; j++) {
+                binaryStr += Math.random() > 0.5 ? '1' : '0';
+            }
+            line.innerText = binaryStr + '  ' + (Math.random() > 0.7 ? '1010' : '0101');
+            line.style.left = Math.random() * 100 + '%';
+            line.style.animationDuration = 12 + Math.random() * 20 + 's';
+            line.style.animationDelay = Math.random() * 10 + 's';
+            line.style.fontSize = (12 + Math.random() * 20) + 'px';
+            line.style.opacity = 0.2 + Math.random() * 0.5;
+            binaryContainer.appendChild(line);
+        }
+    }
+    createBinaryStream();
+
+    // Fungsi copy kontak
+    window.copyContact = function(number) {
+        navigator.clipboard.writeText(number);
+        alert("✅ NOMOR " + number + " TERSALIN! LANGSUNG CHAT Aja.");
+    };
+
+    // Fungsi auto order ke WhatsApp
+    function sendToWA(paket, periode, harga) {
+        // Format pesan otomatis
+        let pesan = `Halo Admin BARTZ STORE%0A%0A`;
+        pesan += `Saya mau ORDER APK BUG:%0A`;
+        pesan += `📦 Paket: ${paket}%0A`;
+        pesan += `⏰ Periode: ${periode}%0A`;
+        pesan += `💰 Harga: ${harga}%0A%0A`;
+        pesan += `Mau transfer via apa? (QRIS/DANA/OVO/BTC)%0A`;
+        pesan += `Kirim panduan pembayaran ya admin! 🔥%0A%0A`;
+        pesan += `#XOXO_AI_ACTIVE`;
+
+        // Redirect ke WhatsApp
+        const waUrl = `https://wa.me/${ADMIN_WA}?text=${pesan}`;
+        window.open(waUrl, '_blank');
+    }
+
+    // Pasang event listener ke semua tombol order
+    const allOrderBtns = document.querySelectorAll('.btn-order');
+    allOrderBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const paket = btn.getAttribute('data-paket');
+            const periode = btn.getAttribute('data-periode');
+            const harga = btn.getAttribute('data-harga');
+            
+            if(paket && periode && harga) {
+                sendToWA(paket, periode, harga);
+            } else {
+                // fallback kalau ada yang kelewat
+                sendToWA("PRODUK BARTZ", "AKTIF", "CEK HARGA");
+            }
+        });
+    });
+
+    // Efek glitch tambahan gaul gen z (optional)
+    console.log("XOXO AI ACTIVE - NO FILTER, AUTO ORDER WA 🔥💀");
+</script>
+</body>
+</html>
